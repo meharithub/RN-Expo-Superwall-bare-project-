@@ -1,4 +1,4 @@
-package com.rnexposuperwall
+package com.meharithib.rnexpo
 
 import android.os.Build
 import android.os.Bundle
